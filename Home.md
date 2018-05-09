@@ -20,6 +20,29 @@ It provides a conversational interface, that allows users to chat with the virtu
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/raw/master/Documentation/user_stories.jpg|alt=userstories]]
 
 # Technical Paper
-[techpaper](https://drive.google.com/open?id=1Jk88zJAYBP5fnywxhAeNpoy2xKqJaQZl)
-[Tech Paper](NewsAssistant/Documentation/Team_B_Conversational_News_assistant-Tech-Paper-final.pdf "Tech Paper PDF")
+[Tech Paper](https://drive.google.com/open?id=1Jk88zJAYBP5fnywxhAeNpoy2xKqJaQZl "Tech Paper PDF")
+
+# Architecture
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Architecture.jpg|alt=architecture]]
+
+# Logic Flow
+## Login
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Login_UML.png|alt=login]]
+
+## Chat Process
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Chatbot.png|alt=chat]]
+
+## Chatbot
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/UML_chatbot.jpg|alt=chatbot]]
+
+# Presentations
+[Presentation 1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-1.pptx)
+
+[Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
+
+
+
+
+
+
 
