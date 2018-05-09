@@ -50,5 +50,6 @@ It provides a conversational interface, that allows users to chat with the virtu
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot.jpg|alt=chatbot]]
 
 
-
+# Workflow Timeline
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/Project-Gantt-Chart.jpg|alt=workflow]]
 
