@@ -40,8 +40,14 @@ It provides a conversational interface, that allows users to chat with the virtu
 
 [Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
 
+# Screenshots
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/login_page.jpg|alt=login]]
 
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/register_page.jpg|alt=register]]
 
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/database.jpg|alt=database]]
+
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot.jpg|alt=chatbot]]
 
 
 
