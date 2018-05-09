@@ -22,6 +22,14 @@ It provides a conversational interface, that allows users to chat with the virtu
 # Technical Paper
 [Tech Paper](https://drive.google.com/open?id=1Jk88zJAYBP5fnywxhAeNpoy2xKqJaQZl "Tech Paper PDF")
 
+# Tools Used 
+**Coding:** _Visual Studio, Atom Editor_
+
+**Team Communication:** _Slack and in-class meetings_
+
+**Code versioning:** _Git_
+
+
 # Architecture
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Architecture.jpg|alt=architecture]]
 
