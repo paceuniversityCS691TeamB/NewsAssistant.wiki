@@ -14,7 +14,6 @@ It provides a conversational interface, that allows users to chat with the virtu
 | [Kinnari Jasoliya](https://github.com/KJasoliya) | Python Coding & Business Logic Design |
 | [Longyuan Chu](https://github.com/czcly0) | Python Unit Testing |
 | [Pradeep Prakash](https://github.com/pradeep-prakash) | Product Owner & Machine Learning Model Design |
-| Wahidur Rahman | Database Design & Maintenance |
 
 # User Stories
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/raw/master/Documentation/user_stories.jpg|alt=userstories]]
