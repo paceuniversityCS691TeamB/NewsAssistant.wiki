@@ -43,9 +43,19 @@ It provides a conversational interface, that allows users to chat with the virtu
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/UML_chatbot.jpg|alt=chatbot]]
 
 # Presentations
+
+## Semester 1
 [Presentation 1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-1.pptx)
 
 [Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
+
+## Semester 2
+[Sprint 1 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint1Presentation.pdf)
+
+[Sprint 2 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint2Presentation.pdf)
+
+[Sprint 3 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint3Presentation.pdf)
+
 
 # Screenshots
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/login_page.jpg|alt=login]]
