@@ -56,8 +56,7 @@ It provides a conversational interface, that allows users to chat with the virtu
 
 [Sprint 3 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint3Presentation.pdf)
 
-[Product Backlog]
-(https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
+[Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
 
 # Screenshots
