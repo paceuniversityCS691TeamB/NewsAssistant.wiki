@@ -2,6 +2,8 @@
 
 ## Team Members
 
+![TeamMembers](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/teamMembers.png)
+
 | Name          | Role          |
 | ------------- |:-------------:|
 | [Chandni Shah](https://github.com/ChandniRShah)| Developer & Tester |
