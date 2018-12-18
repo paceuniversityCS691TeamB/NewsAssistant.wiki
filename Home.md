@@ -12,8 +12,8 @@
 | [Longyuan Chu](https://github.com/czcly0) | Developer & Tester |
 | [Pradeep Prakash](https://github.com/pradeep-prakash) | Developer & Tester |
 
-## User Stories
-[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/raw/master/Documentation/user_stories.jpg|alt=userstories]]
+## User Stories Status
+[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/UserStoriesStatus.png]]
 
 # Architecture
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Architecture.jpg|alt=architecture]]
