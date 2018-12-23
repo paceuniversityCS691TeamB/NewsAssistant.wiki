@@ -66,3 +66,6 @@ In-class meetings
 
 ## Signup Form
 ![Signup](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/signup.gif)
+
+## Login Form
+![Login Form](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/login.gif)
