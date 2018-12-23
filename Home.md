@@ -37,6 +37,9 @@
 ## User Stories Status
 [Product Backlog - CS692](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog-CS692.pdf)
 
+## User Manual
+[User Manual](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/USER%20MANUAL.docx)
+
 # Presentations
 
 ## CS 691 (Semester 1)
