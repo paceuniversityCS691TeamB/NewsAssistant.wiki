@@ -62,6 +62,8 @@ In-class meetings
 
 [Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
-#Demo Video
+# Demo Video
+[Video1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4)
+
 https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4
 <video src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4" width="320" height="200" controls preload></video>
