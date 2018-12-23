@@ -66,4 +66,10 @@ In-class meetings
 [Video1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4)
 
 https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4
-<video src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4" width="320" height="200" controls preload></video>
+
+https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.webmhd.webm
+
+<video width="320" height="200" controls preload> 
+    <source src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4"></source> 
+    <source src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.webmhd.webm"></source> 
+</video>
