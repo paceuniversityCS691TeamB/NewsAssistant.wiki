@@ -81,3 +81,5 @@ https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentat
 https://youtu.be/puZry7-8sgA
 
 [![Alt text](https://img.youtube.com/vi/https://youtu.be/puZry7-8sgA/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/puZry7-8sgA)
+
+![gif](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ezgif.com-crop.gif)
