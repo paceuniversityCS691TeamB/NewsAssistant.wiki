@@ -81,3 +81,6 @@ In-class meetings
 
 ## Chatbot News Category Query
 ![Chatbot News Categories](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-news-categories.gif)
+
+## Chatbot Search for News on Topic
+![Chatbot Topic Search](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-topic-search.gif) 
