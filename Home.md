@@ -35,7 +35,10 @@
 [Tech Paper-CS692 (Implemented System)](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/News_assistant-Tech-Paper-CS692.pdf)
 
 ## User Stories Status
-[Product Backlog - CS692](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog-CS692.pdf)
+[User Stories - CS692](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/User-Stories-CS692.pdf)
+
+## Product Backlog
+[Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog-CS692.pdf)
 
 ## User Manual
 [User Manual](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/USER%20MANUAL.docx)
@@ -56,7 +59,6 @@
 
 [Sprint 4 Status Presentation](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint4Presentation.pptx)
 
-[Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
 ## Tools Used 
 ```
