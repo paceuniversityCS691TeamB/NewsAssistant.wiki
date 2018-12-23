@@ -40,6 +40,11 @@
 ## Product Backlog
 [Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog-CS692.pdf)
 
+## Burndown Charts
+[Sprints Burndown Chart](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Burndown-Chart-Sprints.pdf)
+
+[Stories Burndown Chart](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Burndown-Chart-Stories.pdf)
+
 ## User Manual
 [User Manual](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/USER%20MANUAL.docx)
 
