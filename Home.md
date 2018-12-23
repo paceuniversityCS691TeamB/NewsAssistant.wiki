@@ -64,4 +64,5 @@ In-class meetings
 
 # Application Demos
 
+## Signup Form
 ![Signup](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/signup.gif)
