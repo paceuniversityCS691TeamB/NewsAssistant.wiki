@@ -75,3 +75,6 @@ In-class meetings
 
 ## Chatbot Welcome Message
 ![Chatbot Welcome](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-welcome.gif)
+
+## Chatbot Asking for User Query
+![Chatbot Action](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-action.gif)
