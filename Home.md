@@ -62,24 +62,6 @@ In-class meetings
 
 [Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
-# Demo Video
-[Video1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4)
+# Application Demos
 
-https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4
-
-![Video11](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.webmhd.webm)
-
-[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.webmhd.webm|alt=video]]
-
-<video width="320" height="200" controls preload> 
-    <source src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.mp4"></source> 
-    <source src="https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/2018-12-22%2020-31-05.webmhd.webm"></source> 
-</video>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/puZry7-8sgA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-https://youtu.be/puZry7-8sgA
-
-[![Alt text](https://img.youtube.com/vi/https://youtu.be/puZry7-8sgA/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/puZry7-8sgA)
-
-![gif](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ezgif.com-crop.gif)
+![Signup](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/signup.gif)
