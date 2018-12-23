@@ -48,12 +48,12 @@ In-class meetings
 
 # Presentations
 
-## Semester 1
+## CS 691 (Semester 1)
 [Presentation 1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-1.pptx)
 
 [Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
 
-## Semester 2
+## CS 692 (Semester 2)
 [Sprint 1 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint1Presentation.pdf)
 
 [Sprint 2 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint2Presentation.pdf)
