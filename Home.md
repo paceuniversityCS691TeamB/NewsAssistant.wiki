@@ -28,8 +28,31 @@
 ## Chatbot
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/UML_chatbot.jpg|alt=chatbot]]
 
-## Technical Paper
-[Tech Paper](https://drive.google.com/open?id=1Jk88zJAYBP5fnywxhAeNpoy2xKqJaQZl "Tech Paper PDF")
+
+# Documentation
+
+## Technical Papers
+[Tech Paper-CS691 (Proposed System)](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Conversational_News_assistant-Tech-Paper-CS691.pdf)
+
+[Tech Paper-CS692 (Implemented System)](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/News_assistant-Tech-Paper-CS692.pdf)
+
+# Presentations
+
+## CS 691 (Semester 1)
+[Presentation 1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-1.pptx)
+
+[Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
+
+## CS 692 (Semester 2)
+[Sprint 1 Status Presentation](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint1Presentation.pdf)
+
+[Sprint 2 Status Presentation](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint2Presentation.pdf)
+
+[Sprint 3 Status Presentation](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint3Presentation.pdf)
+
+[Sprint 4 Status Presentation](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint4Presentation.pptx)
+
+[Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
 ## Tools Used 
 ```
@@ -45,22 +68,6 @@ Slack
 ```
 In-class meetings
 ```
-
-# Presentations
-
-## CS 691 (Semester 1)
-[Presentation 1](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-1.pptx)
-
-[Presentation 2](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/TeamB-Conversational_News_Assistant_Presentation-2.pdf)
-
-## CS 692 (Semester 2)
-[Sprint 1 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint1Presentation.pdf)
-
-[Sprint 2 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint2Presentation.pdf)
-
-[Sprint 3 Status](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Sprint3Presentation.pdf)
-
-[Product Backlog](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog.xlsx)
 
 # Application Demos
 
