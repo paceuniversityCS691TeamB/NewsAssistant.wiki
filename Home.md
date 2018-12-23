@@ -72,3 +72,6 @@ In-class meetings
 
 ## News Categories
 ![News Categories](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/categories.gif)
+
+## Chatbot Welcome Message
+![Chatbot Welcome](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-welcome.gif)
