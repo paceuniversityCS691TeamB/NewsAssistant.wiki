@@ -87,3 +87,6 @@ In-class meetings
 
 ## Chatbot Telling a Joke
 ![Chatbot Joke](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-joke.gif)
+
+## Chatbot End of Conversation
+![Chatbot End](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-end.gif)
