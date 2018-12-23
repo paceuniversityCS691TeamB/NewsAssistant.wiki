@@ -84,3 +84,6 @@ In-class meetings
 
 ## Chatbot Search for News on Topic
 ![Chatbot Topic Search](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-topic-search.gif) 
+
+## Chatbot Telling a Joke
+![Chatbot Joke](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/chatbot-joke.gif)
