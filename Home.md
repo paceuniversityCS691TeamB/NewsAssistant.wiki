@@ -70,6 +70,9 @@ In-class meetings
 ## Login Form
 ![Login Form](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/login.gif)
 
+## News Detail View
+![News Detail](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/news-detail.gif)
+
 ## News Categories
 ![News Categories](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/categories.gif)
 
