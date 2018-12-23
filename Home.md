@@ -12,8 +12,6 @@
 | [Longyuan Chu](https://github.com/czcly0) | Developer & Tester |
 | [Pradeep Prakash](https://github.com/pradeep-prakash) | Developer & Tester |
 
-## User Stories Status
-[[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/screenshots/UserStoriesStatus.png]]
 
 # Architecture
 [[https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Architecture.jpg|alt=architecture]]
@@ -35,6 +33,9 @@
 [Tech Paper-CS691 (Proposed System)](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/Conversational_News_assistant-Tech-Paper-CS691.pdf)
 
 [Tech Paper-CS692 (Implemented System)](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/News_assistant-Tech-Paper-CS692.pdf)
+
+## User Stories Status
+[Product Backlog - CS692](https://github.com/paceuniversityCS691TeamB/NewsAssistant/blob/master/Documentation/ProductBacklog-CS692.pdf)
 
 # Presentations
 
